@@ -1,0 +1,17 @@
+{
+  "Saha Dolabı (LTE)": "192.168.3.3",
+  "Motor ": "192.168.5.12",
+  "socket_port": 8080,
+  "developer": "Naci",
+  "ip": "91.14.44.43",
+  "ip2": "91.14.44.143",
+
+  "Raspberry Pi": {
+    "ip": "91.14.44.44",
+    "comment": "Ses Sistemi Kontrolcüsü"
+  },
+  "RF Modül": {
+    "ip": "8.8.8.8",
+    "comment": "Uzak Bağlantı Birimi"
+  }
+}
